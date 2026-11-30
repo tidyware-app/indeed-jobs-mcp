@@ -1,5 +1,7 @@
 # Indeed Jobs MCP
 
+[![tidyware-app/indeed-jobs-mcp MCP server](https://glama.ai/mcp/servers/tidyware-app/indeed-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tidyware-app/indeed-jobs-mcp)
+
 An MCP server with one tool, `search_indeed_jobs`, that lets Claude, Cursor or any MCP client search **live Indeed job postings** in 9 countries and get clean JSON back:
 
 - salary parsed into numbers: `salaryMin`, `salaryMax`, `salaryPeriod`, `salaryCurrency`, plus a yearly estimate
